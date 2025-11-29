@@ -91,14 +91,16 @@ This video shows how the LED brightness smoothly changes as the potentiometer is
 
 ## 📁 Project Structure
 
-``` 
+```
 ARDUINO_analogRead/
 │
 ├── Potentiometer_and_Bright.cpp     # Main Arduino sketch
 │
 ├── README.md                         # You're reading it :)
 │
-└── madia_files/
+├── LICENSE                           # MIT License file
+│
+└── media_files/
       ├── potentiometer_wiring_diagram.jpg
       ├── real_system_photo.jpg
       └── real_system_video.mp4

@@ -1,7 +1,7 @@
 
 void setup()
 {
-  Serial.begin(9600); // монитор порта
+  Serial.begin(9600); // port monitoring
   pinMode(A1, INPUT);
   pinMode(10, OUTPUT);
 };
